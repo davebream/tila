@@ -1,11 +1,13 @@
 merge_queue:
-  mode: serial
   max_parallel_checks: 1
 
 # CI computes scopes from Turbo's affected packages, including dependents.
 scopes:
   source:
     manual:
+    barrier_files:
+      include:
+        - '**/*'
 
 queue_rules:
   - name: default
